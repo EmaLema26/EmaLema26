@@ -1,16 +1,37 @@
-## Hi there 👋
+# Emanuel Godfrey Lema
 
-<!--
-**EmaLema26/EmaLema26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Graduate researcher in Mechanical Engineering**  
+Korea University of Technology and Education (KOREATECH) · South Korea
 
-Here are some ideas to get you started:
+## Research interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+1. **Fault-tolerant control** and control allocation when actuators fail
+2. **UAV dynamics and autonomous flight control**, including attitude and trajectory control
+3. **Autonomous robotic systems** and how robots use sensor feedback to adapt to their surroundings
+
+## [Three-Rotor Recovery](https://github.com/EmaLema26/Fault-Tolerant-Control_v2)
+
+**Can a quadrotor stop losing altitude after one rotor fails completely, even while it spins?**
+
+I investigate how to distribute thrust among the three remaining rotors to slow the descent while the aircraft spins. In standalone simulations, I compare how much altitude the quadrotor loses and how far it tilts when the controller starts with different motor commands.
+
+I also work with PX4 and Gazebo to study how the flight controller responds to a simulated rotor failure.
+
+## Conference presentation
+
+**Sensor-Informed Rotation Management for Fault-Tolerant Control of Quadrotors Under Complete Single-Rotor Failure**  
+Lema Emanuel Godfrey and Lee Dongoo  
+제6회 국방로봇학회 학술대회 · 2026
+
+## Tools I use
+
+| Area | Tools |
+| --- | --- |
+| Flight control and simulation | PX4, Gazebo, software-in-the-loop (SITL) testing |
+| Programming and analysis | C++, Python |
+| Mechanical design and 3D modeling | SOLIDWORKS |
+| Development and version control | Linux, Git, GitHub |
+
+## What I plan to study next
+
+I plan to study AI for drone perception and control. I’m interested in how a drone can interpret its surroundings and use that information to guide its flight.
