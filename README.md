@@ -3,6 +3,8 @@
 **Graduate researcher in Mechanical Engineering**  
 Korea University of Technology and Education (KOREATECH) · South Korea
 
+[**Academic website**](https://emalema26.github.io/) · [Research videos](https://emalema26.github.io/projects/index.html#gazebo) · [Publications and presentations](https://emalema26.github.io/publications/index.html)
+
 ## Research interests
 
 1. **Fault-tolerant control** and control allocation when actuators fail
