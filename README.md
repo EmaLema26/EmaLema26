@@ -19,6 +19,12 @@ I investigate how to distribute thrust among the three remaining rotors to slow 
 
 I also work with PX4 and Gazebo to study how the flight controller responds to a simulated rotor failure.
 
+## Conference paper
+
+**[Distributed Robust Formation Control for Multi-QUAVs under Actuator Faults and Stochastic Wind: A Nussbaum-based Sliding Mode Approach](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12757917)**  
+Lema Emanuel Godfrey and Lee Dongoo  
+KSAS 2026 Spring Conference · Book of Abstracts, pp. 976–977 · March 2026
+
 ## Conference presentation
 
 **Sensor-Informed Rotation Management for Fault-Tolerant Control of Quadrotors Under Complete Single-Rotor Failure**  
